@@ -431,6 +431,22 @@ I'm interested in **Generative AI, Agentic AI, LLM applications, and building in
 
 <div align="center">
 
+---
+
+### 💀 2026 — The Final Commit
+
+> Compiled successfully, executed with warnings, 
+> and pushed to production.
+
+**Release notes:**
+- Added GenAI, Agentic AI & Observability.
+- Fixed 37 bugs.
+- Introduced 103 new bugs.
+- Still debugging BST.
+
+🐍 [Run my final 2026 Python script](2026.py)
+
+
 **⭐ Build. Learn. Deploy. Improve.**
 
 </div>
